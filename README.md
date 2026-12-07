@@ -69,3 +69,15 @@ git log --show-signature
 ```
 
 Der erwartete Schlüssel steht in `.allowed_signers`.
+
+## Zweiter Ort / Second location
+
+Dieselbe Kette liegt zusätzlich unter https://codeberg.org/jamacoe/mailiko-arch-heartbeat (gleiche Commits, gleiche Signaturen).
+
+The same chain is also published at https://codeberg.org/jamacoe/mailiko-arch-heartbeat (same commits, same signatures).
+
+## Lizenz / License
+
+Soweit gesetzlich möglich, verzichtet Jan Coenen (mailiko) auf alle Urheber- und verwandten Schutzrechte an den Heartbeat-Daten in diesem Repository (CC0 1.0 Universal, siehe LICENSE). Zeitstempel-Token stammen von der jeweiligen Zeitstempelstelle; für sie gilt der Verzicht nur, soweit uns Rechte daran zustehen.
+
+To the extent possible under law, Jan Coenen (mailiko) has waived all copyright and related or neighboring rights to the heartbeat data in this repository (CC0 1.0 Universal, see LICENSE). Timestamp tokens originate from the respective timestamping authority; the waiver covers them only to the extent we hold rights in them.
