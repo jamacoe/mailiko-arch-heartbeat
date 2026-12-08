@@ -1,25 +1,25 @@
 {
   "schema": "mailiko-arch-heartbeat/1",
-  "seq": 1215,
-  "utc": "2026-12-08T09:07:05Z",
+  "seq": 1216,
+  "utc": "2026-12-08T10:07:10Z",
   "prev": {
-    "seq": 1214,
-    "sha256": "e94d280078087b2246609d4f788958c585609c6769fec1041bf4f5ccca7ca80c",
-    "path": "heartbeat/2026/12/08/080714Z.json"
+    "seq": 1215,
+    "sha256": "b7b4215e45528dd1e9e021dfba2027d193bf85ed5e6633130ff785fbc8a0e055",
+    "path": "heartbeat/2026/12/08/090705Z.json"
   },
   "archive": {
     "available": true,
-    "objects": 71,
-    "bytes": 107443673,
-    "withEvidenceRecord": 71,
+    "objects": 72,
+    "bytes": 109151420,
+    "withEvidenceRecord": 72,
     "disposed": 7,
     "firstObjectUtc": "2026-10-07T05:10:43Z",
-    "lastObjectUtc": "2026-12-04T10:54:53Z",
-    "indexSha256": "256bc5185faa7a62bbef4b280eacc6e748014e9e306becf242abece8186b013f"
+    "lastObjectUtc": "2026-12-08T10:06:49Z",
+    "indexSha256": "f3ad477a6ed5fde36d412dfed642133eb35100b30f17dd9218965fe01aa7d0f5"
   },
   "integrity": {
     "mode": "presence",
-    "checkedUtc": "2026-12-08T09:07:06Z",
+    "checkedUtc": "2026-12-08T10:07:10Z",
     "missing": 0,
     "modified": 0,
     "noEvidence": 0,
@@ -30,12 +30,12 @@
     "standard": "BSI TR-03125 (TR-ESOR) M.3 / RFC 4998 ERS",
     "digestAlgorithm": "SHA512",
     "tsa": "Sectigo",
-    "runs": 41,
+    "runs": 42,
     "latestRun": {
-      "runId": "20261204-110704Z",
-      "root": "6544054161ccb573c996955c9470d920951571fddd4a0242f00a3739ec516fc6ce65cfdde82c490ee112d9298b9fb61dbc5c850dd622193235cba4cfa1a34a0b",
-      "tsaTime": "2026-12-04T11:07:04Z",
-      "serial": "354800eb45cd48172a35e03120fd8b19ae6c002d",
+      "runId": "20261208-100705Z",
+      "root": "02631d46d2b4fc12cae166531c392816cc72d2f966d32559626e3ad2f92817df9bf1866ede1f3ee0fb35aebb8759a54f7ce75fb623a1fa270e8b0196653d95b0",
+      "tsaTime": "2026-12-08T10:07:05Z",
+      "serial": "29f369db136a76f4af7288ae89d830a25950b911",
       "members": 1,
       "kind": "initial"
     }
