@@ -1,25 +1,25 @@
 {
   "schema": "mailiko-arch-heartbeat/1",
-  "seq": 1316,
-  "utc": "2026-12-12T14:07:08Z",
+  "seq": 1317,
+  "utc": "2026-12-12T15:07:06Z",
   "prev": {
-    "seq": 1315,
-    "sha256": "10c474b5d575aa1ffc6a33af4c6dcc4ed2091068759a41d07e1f55a13f198f0d",
-    "path": "heartbeat/2026/12/12/130708Z.json"
+    "seq": 1316,
+    "sha256": "a4d9d38b6c6f325b66d9fac6685ed91a8538fe76c87a8f4b8f365b707a6da328",
+    "path": "heartbeat/2026/12/12/140708Z.json"
   },
   "archive": {
     "available": true,
-    "objects": 73,
-    "bytes": 109373915,
-    "withEvidenceRecord": 73,
+    "objects": 75,
+    "bytes": 110189313,
+    "withEvidenceRecord": 75,
     "disposed": 7,
     "firstObjectUtc": "2026-10-07T05:10:43Z",
-    "lastObjectUtc": "2026-12-11T16:07:33Z",
-    "indexSha256": "77fab688be19e1e41f3e5ca7590969cfc1b127cb9178dd6b8cd65cd73f6e6b83"
+    "lastObjectUtc": "2026-12-12T14:49:13Z",
+    "indexSha256": "628711056cedac3cef6ef455edaee8c3427b37b20a91171978fce73ec6faf928"
   },
   "integrity": {
     "mode": "presence",
-    "checkedUtc": "2026-12-12T14:07:08Z",
+    "checkedUtc": "2026-12-12T15:07:06Z",
     "missing": 0,
     "modified": 0,
     "noEvidence": 0,
@@ -30,18 +30,18 @@
     "standard": "BSI TR-03125 (TR-ESOR) M.3 / RFC 4998 ERS",
     "digestAlgorithm": "SHA512",
     "tsa": "APED",
-    "runs": 43,
+    "runs": 44,
     "latestRun": {
-      "runId": "20261211-170707Z",
-      "root": "d99fac1f8097477121f38d5eb3a1648b2bdba403df0b25ff07c5c001141e16855e222ba0c0d1ec208fd5ba6caca5b89d3424a504501534ad8c12f030ab7dab0c",
-      "tsaTime": "2026-12-11T17:07:07Z",
-      "serial": "75cdcde4a189e294cc0c8bca1cc4603cf3ba2f76",
-      "members": 1,
+      "runId": "20261212-150705Z",
+      "root": "d90bb306f3eeb6c926ecae98531e695ff457242611dd45051ad35c94fb3be926269365a592775f36e321df1dacf89693b6d44a3738ead29ce439479e69bf3c51",
+      "tsaTime": "2026-12-12T15:07:05Z",
+      "serial": "09bdf5ebbc58dde98e",
+      "members": 2,
       "kind": "initial"
     }
   },
   "host": {
     "tool": "mailiko-arch",
-    "version": "1.0.0+6f3ee8c17c9dfe85553c58f10feec440761e23f8"
+    "version": "1.0.0+6708171342f5e33eb935bc866af3cc230ac3437f"
   }
 }
