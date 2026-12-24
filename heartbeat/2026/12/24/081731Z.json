@@ -1,0 +1,47 @@
+{
+  "schema": "mailiko-arch-heartbeat/1",
+  "seq": 1598,
+  "utc": "2026-12-24T08:17:31Z",
+  "prev": {
+    "seq": 1597,
+    "sha256": "395eacc5faeac3b4d9e7c651208fd96fd2dcff0d41cfd5d54fa63b69fc16d06d",
+    "path": "heartbeat/2026/12/24/070720Z.json"
+  },
+  "archive": {
+    "available": true,
+    "objects": 84,
+    "bytes": 144532491,
+    "withEvidenceRecord": 84,
+    "disposed": 7,
+    "firstObjectUtc": "2026-10-07T05:10:43Z",
+    "lastObjectUtc": "2026-12-23T09:57:01Z",
+    "indexSha256": "06505c06a8cfc3b5015e9049235b7376203972c789b250d623d8b76e8e798d25"
+  },
+  "integrity": {
+    "mode": "presence",
+    "checkedUtc": "2026-12-24T08:17:31Z",
+    "missing": 0,
+    "modified": 0,
+    "noEvidence": 0,
+    "evidenceInvalid": 0,
+    "unregistered": 0
+  },
+  "evidence": {
+    "standard": "BSI TR-03125 (TR-ESOR) M.3 / RFC 4998 ERS",
+    "digestAlgorithm": "SHA512",
+    "tsa": "APED",
+    "runs": 50,
+    "latestRun": {
+      "runId": "20261223-100704Z",
+      "root": "77c78591cce73343ac8033ef4168dac99fea17ff03f3d55d9c9a595d96376f993a49bda9a0966519d839fe15fa5cea7369e2b43eb2aee9f7e7921106f237de61",
+      "tsaTime": "2026-12-23T10:07:04Z",
+      "serial": "00a3876cddfd45",
+      "members": 2,
+      "kind": "initial"
+    }
+  },
+  "host": {
+    "tool": "mailiko-arch",
+    "version": "1.0.0+af8a090b4b66f8fd93a60921a56191a596ef4291"
+  }
+}
